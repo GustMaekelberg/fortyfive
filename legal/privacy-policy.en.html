@@ -123,6 +123,17 @@ nav.lang a {
 <hr>
 <h2>6. Features not active in this version</h2>
 <p>The app contains preparatory code for sharing rides and reports with other users through a server, and for automatically uploading rides to Strava or Garmin Connect. <strong>These features are disabled in this version and not visible in the app; nothing is sent.</strong> Before any of them is ever activated, we will update this policy, notify you in the app and first ask for your explicit consent — which is off by default.</p>
+<h3>6.1 Questions about places (&quot;Confirm on the spot&quot;)</h3>
+<p><strong>Note (prepared, not active):</strong> this feature is behind a flag that is off and is not visible in the app; nothing is sent. It becomes active only after a separate decision, only for invited testers and after this policy has been updated: a server and an account will then be added.</p>
+<p>When the feature is active, the app asks you at a stop or after your ride whether you saw the sign at a place where someone reported a speed zone (&quot;Did you see a 30 sign here?&quot;). You answer Yes, No or Didn't see. An answer never changes your route, your recalculation or the speed the app shows.</p>
+<ul>
+<li><strong>What:</strong> your answer (yes, no or didn't see), the number of the report, where you answered (on the spot or after the ride), a distance class (50, 150 or 300 metres from the report), your account, your random device number (section 8) and the server's time. <strong>No GPS track</strong> and <strong>no exact location of your passage</strong> is stored: the point where you passed the report is sent once, rounded to about 110 metres, only to check the distance, and the server keeps just the distance class. To fetch reports near you, the app sends the centre of a cell of about 1.1 km, not your position.</li>
+<li><strong>Why:</strong> so the administrator can see whether several cyclists confirm the same speed zone before deciding to check it. The result is counts per report (yes, no, didn't see); nothing is automatically approved, made public or used in your route.</li>
+<li><strong>Permission:</strong> explicit and off by default, as in section 6. Voting requires an account; without an account or without your tap nothing is sent. &quot;Answer later&quot; sends nothing.</li>
+<li><strong>Shared with:</strong> only the server service the feature runs on (Supabase). The administrator's list shows only counts per report, no account or device number. Every internet request includes your IP address (section 7).</li>
+<li><strong>Retention:</strong> you can vote up to 30 days after the report; after that we keep only the aggregated counts per report, no individual votes. On your device the app remembers for 30 days which reports it already asked you about (so it never asks the same question twice). An answer that has not been sent yet, for example without coverage, stays in a queue on your device together with the rounded passage point until it is sent, is rejected, or expires 90 minutes after your passage.</li>
+<li><strong>Turning it off:</strong> the feature is off by default. Once it is active, you turn it off in the app settings (Settings → Questions about places); you can also simply ignore any question or choose &quot;Answer later&quot;, in which case nothing is sent.</li>
+</ul>
 <hr>
 <h2>7. External services and internet requests</h2>
 <p>Every internet request inevitably includes your IP address. All connections are encrypted (HTTPS).</p>

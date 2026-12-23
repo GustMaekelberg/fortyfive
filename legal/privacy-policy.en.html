@@ -70,7 +70,7 @@ nav.lang a {
       <a href="./privacy-policy.nl.html">Nederlandse versie</a>
     </nav>
     <h1>Privacy Policy — FortyFive: Speedpedelec GPS</h1>
-<p><strong>Version:</strong> 2.3 — last updated 13 October 2026 <strong>Publisher / data controller:</strong> Gust Maekelberg (private individual, no company, no data protection officer) <strong>Contact:</strong> gust.maekelberg@gmail.com</p>
+<p><strong>Version:</strong> 2.4 — last updated 23 December 2026 <strong>Publisher / data controller:</strong> Gust Maekelberg (private individual, no company, no data protection officer) <strong>Contact:</strong> gust.maekelberg@gmail.com</p>
 <hr>
 <h2>1. Introduction</h2>
 <p>FortyFive (&quot;the app&quot;) is a navigation app for speed pedelecs in Flanders, developed by Gust Maekelberg as an independent personal project. The app plans routes that respect the rules for speed pedelecs, guides you turn by turn and lets you place reports on the map. The app is available for Android and iPhone.</p>
@@ -80,9 +80,9 @@ nav.lang a {
 <ul>
 <li><strong>Your data stays on your device.</strong> Your position, routes, rides and reports are stored locally on your phone. This version of the app has no server of its own and does not send rides or reports to us.</li>
 <li><strong>Location keeps working with the screen off, but only while navigating.</strong> While you navigate, the app follows your position so guidance and spoken instructions continue. On Android you see the notification &quot;FortyFive navigeert&quot; (&quot;FortyFive is navigating&quot;), on iPhone the blue location indicator. The app never asks to use your location &quot;always&quot;.</li>
-<li><strong>Some features contact external services</strong> (MapTiler, Photon/Komoot, Nominatim/OpenStreetMap, GitHub, Expo). Your IP address is sent along and — when searching or looking up an address — your search text or a coordinate.</li>
+<li><strong>Some features contact external services</strong> (MapTiler, Photon/Komoot, Nominatim/OpenStreetMap, GitHub, Expo). Your IP address is sent along and — when searching or looking up an address — your search text or a coordinate, and for app updates a random installation number.</li>
 <li><strong>No ads, no sale of data, no analytics or marketing trackers, no account.</strong></li>
-<li>The app is intended for users aged <strong>18 or older</strong>.</li>
+<li>The app is intended for people who are <strong>legally permitted to ride a speed pedelec</strong>.</li>
 </ul>
 <hr>
 <h2>3. Location data (GPS)</h2>
@@ -162,8 +162,9 @@ nav.lang a {
 </ul>
 <h3>7.5 App updates — Expo</h3>
 <ul>
-<li><strong>What:</strong> at startup the app checks whether a small software update is available.</li>
-<li><strong>With whom:</strong> Expo's update service (<code>u.expo.dev</code>).</li>
+<li><strong>What:</strong> at startup the app checks whether a small software update is available and downloads it if needed. This request includes your IP address, your operating system (Android or iOS), the version of the app code and a <strong>random installation number</strong>. That number is created on your device and is not derived from your device, your name or an account. It stays the same until you clear the app data or reinstall the app; a backup may restore the old number. After a fatal error, the app also sends a short error description with the next check (at most 1024 characters).</li>
+<li><strong>Why:</strong> to be able to deliver software updates.</li>
+<li><strong>With whom:</strong> Expo's update service (<code>u.expo.dev</code>). The installation number is not a name, but Expo can use it to recognise that successive checks come from the same installation.</li>
 </ul>
 <p>We have no access to the data these services keep themselves. Their privacy policies:</p>
 <ul>
@@ -175,7 +176,7 @@ nav.lang a {
 </ul>
 <hr>
 <h2>8. Local settings</h2>
-<p>The app stores a few preferences on your device, such as spoken instructions on or off, the map layers you show and your favourite places. On first launch the app also creates a random device number; it contains no personal data and stays on your device.</p>
+<p>The app stores a few preferences on your device, such as spoken instructions on or off, the map layers you show and your favourite places. On first launch the app also creates a random device number; it contains no personal data and stays on your device. It is a different number from the installation number in section 7.5.</p>
 <hr>
 <h2>9. What the app does NOT do</h2>
 <ul>
@@ -195,7 +196,7 @@ nav.lang a {
 <p>You can always contact us at the address below, or lodge a complaint with the Belgian <strong>Data Protection Authority</strong>: https://www.dataprotectionauthority.be.</p>
 <hr>
 <h2>12. Age</h2>
-<p>The app is intended for users aged 18 or older. We do not knowingly collect data from minors.</p>
+<p>The app is intended for users who are legally permitted to ride a speed pedelec and is not aimed at children. We do not knowingly collect data from minors.</p>
 <hr>
 <h2>13. Changes</h2>
 <p>When the app gains features that change how data is processed, we update this policy. For significant changes we notify you in the app. The current version is always available in the app (Settings → Legal) and on the website.</p>

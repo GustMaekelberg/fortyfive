@@ -70,11 +70,11 @@ nav.lang a {
       <a href="./privacy-policy.nl.html">Nederlandse versie</a>
     </nav>
     <h1>Privacy Policy — FortyFive: Speedpedelec GPS</h1>
-<p><strong>Version:</strong> 2.4 — last updated 23 December 2026 <strong>Publisher / data controller:</strong> Gust Maekelberg (private individual, no company, no data protection officer) <strong>Contact:</strong> gust.maekelberg@gmail.com</p>
+<p><strong>Version:</strong> 2.5 — last updated 26 December 2026 <strong>Publisher / data controller:</strong> Gust Maekelberg (private individual, no company, no data protection officer) <strong>Contact:</strong> gust.maekelberg@gmail.com</p>
 <hr>
 <h2>1. Introduction</h2>
 <p>FortyFive (&quot;the app&quot;) is a navigation app for speed pedelecs in Flanders, developed by Gust Maekelberg as an independent personal project. The app plans routes that respect the rules for speed pedelecs, guides you turn by turn and lets you place reports on the map. The app is available for Android and iPhone.</p>
-<p>This policy explains what data the app processes, why, who it is shared with, how long it is kept and what rights you have under the General Data Protection Regulation (GDPR). Version 2.1 replaces version 1.0, which no longer matched how the app works.</p>
+<p>This policy explains what data the app processes, why, who it is shared with, how long it is kept and what rights you have under the General Data Protection Regulation (GDPR). This policy replaces version 1.0, which no longer matched how the app works.</p>
 <hr>
 <h2>2. Summary</h2>
 <ul>
@@ -91,8 +91,8 @@ nav.lang a {
 <li><strong>What:</strong> your current GPS position.</li>
 <li><strong>Why:</strong> to centre the map on your surroundings, use &quot;My location&quot; as a starting point and prepare the offline routing data around you.</li>
 <li><strong>Permission:</strong> the standard Android or iOS location prompt (&quot;while using the app&quot;). If you decline, you can still enter your start and destination manually.</li>
-<li><strong>Shared with:</strong> nobody. The position stays in your device's memory.</li>
-<li><strong>Retention:</strong> not stored; it disappears when you close the app.</li>
+<li><strong>Shared with:</strong> nobody. The position stays in your device's memory. One exception: if you choose your current location as Home during first launch, that position is sent to Nominatim to turn it into an address (section 7.2).</li>
+<li><strong>Retention:</strong> not stored; it disappears when you close the app. A position you choose as Home yourself stays on your device as a favourite address until you delete it (section 8).</li>
 </ul>
 <h3>3.2 Turn-by-turn navigation</h3>
 <ul>
@@ -145,7 +145,7 @@ nav.lang a {
 </ul>
 <h3>7.2 Coordinate to address — Nominatim (OpenStreetMap Foundation)</h3>
 <ul>
-<li><strong>What:</strong> a coordinate, when you pick a point on the map or place a report.</li>
+<li><strong>What:</strong> a coordinate, when you pick a point on the map, place a report or choose your current location as Home.</li>
 <li><strong>Why:</strong> to show a readable address.</li>
 <li><strong>How precise:</strong> the coordinate is rounded to about 10 metres before it is sent. A looked-up address stays in the app's working memory only while the app is running, so the same place is not requested again; it is not stored on disk.</li>
 <li><strong>With whom:</strong> Nominatim by the OpenStreetMap Foundation (<code>nominatim.openstreetmap.org</code>).</li>
@@ -189,6 +189,7 @@ nav.lang a {
 <hr>
 <h2>10. Security</h2>
 <p>Your data is kept in the app's private storage on your device, which other apps cannot access. Connections to external services use HTTPS.</p>
+<p>If you have turned on the Apple (iCloud) or Google backup on your device, your rides, reports and places can be part of that backup. You manage that backup in your device settings; FortyFive has no access to it.</p>
 <hr>
 <h2>11. Your rights</h2>
 <p>Under the GDPR you have the right to access, rectification, erasure, restriction of processing, objection, data portability and withdrawal of consent.</p>

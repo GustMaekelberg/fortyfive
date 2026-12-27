@@ -70,17 +70,18 @@ nav.lang a {
       <a href="./privacy-policy.en.html">English version</a>
     </nav>
     <h1>Privacybeleid — FortyFive: Speedpedelec GPS</h1>
-<p><strong>Versie:</strong> 2.5 — laatst bijgewerkt op 26 december 2026 <strong>Uitgever / verwerkingsverantwoordelijke:</strong> Gust Maekelberg (natuurlijk persoon, geen vennootschap, geen functionaris voor gegevensbescherming) <strong>Contact:</strong> gust.maekelberg@gmail.com</p>
+<p><strong>Versie:</strong> 2.6 — laatst bijgewerkt op 28 december 2026 <strong>Uitgever / verwerkingsverantwoordelijke:</strong> Gust Maekelberg (natuurlijk persoon, geen vennootschap, geen functionaris voor gegevensbescherming) <strong>Contact:</strong> gust.maekelberg@gmail.com</p>
 <hr>
 <h2>1. Inleiding</h2>
-<p>FortyFive (&quot;de app&quot;) is een navigatie-app voor speedpedelecs in Vlaanderen, ontwikkeld door Gust Maekelberg als onafhankelijk persoonlijk project. De app plant routes die rekening houden met de regels voor speedpedelecs, begeleidt je afslag per afslag en laat je meldingen op de kaart plaatsen. De app is beschikbaar voor Android en iPhone.</p>
+<p>FortyFive (&quot;de app&quot;) is een navigatie-app voor speedpedelecs in Vlaanderen, ontwikkeld door Gust Maekelberg als onafhankelijk persoonlijk project. De app plant routes die rekening houden met de regels voor speedpedelecs, stelt op vraag een mooie route of een rondrit voor, toont het weer bij een route, begeleidt je afslag per afslag en laat je meldingen op de kaart plaatsen.</p>
 <p>Dit privacybeleid legt uit welke gegevens de app verwerkt, waarom, met wie ze gedeeld worden, hoe lang ze bewaard worden en welke rechten je hebt onder de Algemene Verordening Gegevensbescherming (AVG/GDPR). Dit beleid vervangt versie 1.0, die niet meer overeenkwam met de werking van de app.</p>
 <hr>
 <h2>2. In het kort</h2>
 <ul>
 <li><strong>Je gegevens blijven op je toestel.</strong> Je positie, je routes, je ritten en je meldingen worden lokaal op je telefoon bewaard. Deze versie van de app heeft geen eigen server en verstuurt geen ritten of meldingen naar ons.</li>
-<li><strong>Locatie blijft werken met het scherm uit, maar enkel tijdens navigatie.</strong> Zolang je navigeert, volgt de app je positie zodat de begeleiding en gesproken instructies doorlopen. Op Android zie je dan de melding &quot;FortyFive navigeert&quot;, op iPhone de blauwe locatie-indicator. De app vraagt geen toestemming om je locatie &quot;altijd&quot; te gebruiken.</li>
-<li><strong>Enkele functies spreken externe diensten aan</strong> (MapTiler, Photon/Komoot, Nominatim/OpenStreetMap, GitHub, Expo). Daarbij gaan je IP-adres en — bij zoeken of het opzoeken van een adres — je zoektekst of een coördinaat mee, en bij app-updates een willekeurig installatienummer.</li>
+<li><strong>Locatie blijft werken met het scherm uit, maar enkel tijdens navigatie.</strong> Zolang je navigeert, volgt de app je positie zodat de begeleiding en gesproken instructies doorlopen. Je toestel toont dan dat de app je locatie gebruikt: de vaste melding &quot;FortyFive navigeert&quot; of de blauwe locatie-indicator, afhankelijk van je besturingssysteem. De app vraagt geen toestemming om je locatie &quot;altijd&quot; te gebruiken.</li>
+<li><strong>Enkele functies spreken externe diensten aan</strong> (MapTiler, Photon/Komoot, Nominatim/OpenStreetMap, Open-Meteo, GitHub, Expo). Daarbij gaan je IP-adres en — bij zoeken of het opzoeken van een adres — je zoektekst of een coördinaat mee, bij het weer een plek afgerond op ongeveer 4 km, en bij app-updates een willekeurig installatienummer.</li>
+<li><strong>Crashmeldingen (Sentry), zodra ze aanstaan,</strong> bevatten de foutmelding en technische gegevens over je toestel en de app, maar geen naam, locatie, routes of zoekopdrachten (sectie 7.7).</li>
 <li><strong>Geen advertenties, geen verkoop van gegevens, geen analytics- of marketing-trackers, geen account.</strong></li>
 <li>De app is bestemd voor wie <strong>wettelijk een speedpedelec mag besturen</strong>.</li>
 </ul>
@@ -90,7 +91,7 @@ nav.lang a {
 <ul>
 <li><strong>Wat:</strong> je actuele GPS-positie.</li>
 <li><strong>Waarom:</strong> om de kaart op je omgeving te centreren, &quot;Mijn locatie&quot; als vertrekpunt te gebruiken en de offline routedata rond jou klaar te zetten.</li>
-<li><strong>Toestemming:</strong> de standaard locatievraag van Android of iOS (&quot;tijdens gebruik van de app&quot;). Weiger je, dan kan je vertrek- en eindpunt nog altijd zelf ingeven.</li>
+<li><strong>Toestemming:</strong> de standaard locatievraag van je toestel (&quot;tijdens gebruik van de app&quot;). Weiger je, dan kan je vertrek- en eindpunt nog altijd zelf ingeven.</li>
 <li><strong>Gedeeld met:</strong> niemand. De positie blijft in het werkgeheugen van je toestel. Eén uitzondering: kies je bij de eerste start je huidige locatie als Thuis, dan gaat die positie naar Nominatim om er een adres van te maken (sectie 7.2).</li>
 <li><strong>Bewaartermijn:</strong> niet bewaard; verdwijnt wanneer je de app sluit. Een positie die je zelf als Thuis kiest, blijft als favoriet adres op je toestel staan tot je ze wist (sectie 8).</li>
 </ul>
@@ -98,12 +99,14 @@ nav.lang a {
 <ul>
 <li><strong>Wat:</strong> tijdens een actieve navigatie een doorlopende GPS-stroom — positie, rijrichting, snelheid, nauwkeurigheid en hoogte, ongeveer elke seconde of elke 5 meter.</li>
 <li><strong>Waarom:</strong> om je afslag per afslag te begeleiden en gesproken instructies te geven, ook als je scherm vergrendeld is. Op een speedpedelec (tot 45 km/u) moet je je ogen op de weg kunnen houden.</li>
-<li><strong>Hoe je dit ziet:</strong> op Android draait tijdens de navigatie een <em>foreground service</em> met de vaste melding <strong>&quot;FortyFive navigeert&quot;</strong>; op iPhone toont het systeem de blauwe locatie-indicator. Zodra je de navigatie stopt of aankomt, stopt ook het volgen van je locatie.</li>
-<li><strong>Toestemming:</strong> dezelfde &quot;tijdens gebruik&quot;-toestemming als in 3.1. De navigatie start altijd terwijl je de app gebruikt; daarom is er geen aparte achtergrond- of &quot;altijd&quot;-toestemming nodig. Op Android gebruikt de app hiervoor ook de systeemrechten <code>FOREGROUND_SERVICE</code>, <code>FOREGROUND_SERVICE_LOCATION</code>, <code>WAKE_LOCK</code> en <code>POST_NOTIFICATIONS</code>.</li>
+<li><strong>Hoe je dit ziet:</strong> tijdens de navigatie toont je toestel dat de app je locatie gebruikt: afhankelijk van je besturingssysteem een vaste melding <strong>&quot;FortyFive navigeert&quot;</strong> (een zogenaamde <em>foreground service</em>) of de blauwe locatie-indicator. Zodra je de navigatie stopt of aankomt, stopt ook het volgen van je locatie.</li>
+<li><strong>Toestemming:</strong> dezelfde &quot;tijdens gebruik&quot;-toestemming als in 3.1. De navigatie start altijd terwijl je de app gebruikt; daarom is er geen aparte achtergrond- of &quot;altijd&quot;-toestemming nodig. Waar het besturingssysteem daarom vraagt, gebruikt de app hiervoor ook de systeemrechten <code>FOREGROUND_SERVICE</code>, <code>FOREGROUND_SERVICE_LOCATION</code>, <code>WAKE_LOCK</code> en <code>POST_NOTIFICATIONS</code>.</li>
 <li><strong>Gedeeld met:</strong> niemand. De GPS-stroom voedt enkel de lokale rit-opname (sectie 4).</li>
 </ul>
 <h3>3.3 Locatie bij een melding</h3>
 <p>Wanneer je een melding plaatst (sectie 5), gebruikt de app je huidige positie of een punt dat je zelf op de kaart aanduidt. Die coördinaat wordt naar Nominatim/OpenStreetMap gestuurd om er een adres van te maken (sectie 7.2). Houd er rekening mee dat dit een precieze locatie kan zijn, bijvoorbeeld bij je woning of werk.</p>
+<h3>3.4 Mooie route en rondrit</h3>
+<p>Op vraag zoekt de app een route die beter past bij wat je onderweg wilt zien (bijvoorbeeld groen, water of rustige wegen), of een rondrit van een gekozen duur zonder bestemming. De app berekent dat op je toestel, met landschapsgegevens die in de app zitten. Daarvoor gaat er niets naar buiten. Bij een route vraagt de app wel het weer op (sectie 7.6), en tik je op een link naar het straatbeeld, dan opent die een externe kaartdienst (sectie 7.8). De ritten volgen dezelfde regels voor speedpedelecs als elke andere route.</p>
 <hr>
 <h2>4. Rit-opname (lokaal)</h2>
 <ul>
@@ -116,8 +119,8 @@ nav.lang a {
 <h2>5. Meldingen (&quot;Melden&quot;)</h2>
 <ul>
 <li><strong>Wat:</strong> een categorie (verkeer, geblokkeerde weg, risicogebied, kaartcorrectie of suggestie), de coördinaat, een optionele notitie (maximaal 280 tekens) en tijdstempels. Er is bewust <strong>geen</strong> categorie voor flitsers of politiecontroles.</li>
-<li><strong>Waarom:</strong> zodat je situaties onderweg kan bijhouden en terugzien op de kaart.</li>
-<li><strong>Gedeeld met:</strong> in deze versie <strong>niemand</strong> — meldingen worden enkel op je eigen toestel bewaard en zijn niet zichtbaar voor andere gebruikers. De enige uitzondering is het adres-opzoeken via Nominatim (sectie 3.3).</li>
+<li><strong>Waarom:</strong> zodat je situaties onderweg kan bijhouden en terugzien op de kaart. Je eigen meldingen staan als icoon op de kaart, en tijdens een navigatie toont de app een kort seintje vlak voor je langs een eigen melding op je route passeert. Dat seintje wordt op je toestel berekend; er gaat daarvoor niets over het internet.</li>
+<li><strong>Gedeeld met:</strong> in deze versie <strong>niemand</strong> — meldingen worden enkel op je eigen toestel bewaard en zijn niet zichtbaar voor andere gebruikers. Meldingen delen met andere gebruikers staat in deze versie niet aan (sectie 6). De enige uitzondering is het adres-opzoeken via Nominatim (sectie 3.3).</li>
 <li><strong>Bewaartermijn:</strong> tot je de melding wist of de app verwijdert. Per categorie geldt een geldigheidsduur (bijvoorbeeld 3 uur, 24 uur of 30 dagen) die enkel bepaalt hoe lang de melding op de kaart getoond wordt.</li>
 </ul>
 <hr>
@@ -162,10 +165,30 @@ nav.lang a {
 </ul>
 <h3>7.5 App-updates — Expo</h3>
 <ul>
-<li><strong>Wat:</strong> bij het opstarten controleert de app of er een kleine software-update klaarstaat en haalt die zo nodig op. Daarbij gaan mee: je IP-adres, je besturingssysteem (Android of iOS), de versie van de app-code en een <strong>willekeurig installatienummer</strong>. Dat nummer wordt op je toestel aangemaakt en is niet afgeleid van je toestel, je naam of een account. Het blijft gelijk tot je de app-gegevens wist of de app opnieuw installeert; een back-up kan het oude nummer terugzetten. Na een fatale fout stuurt de app bij de volgende controle ook een korte foutbeschrijving mee (hoogstens 1024 tekens).</li>
+<li><strong>Wat:</strong> bij het opstarten controleert de app of er een kleine software-update klaarstaat en haalt die zo nodig op. Daarbij gaan mee: je IP-adres, het besturingssysteem van je toestel, de versie van de app-code en een <strong>willekeurig installatienummer</strong>. Dat nummer wordt op je toestel aangemaakt en is niet afgeleid van je toestel, je naam of een account. Het blijft gelijk tot je de app-gegevens wist of de app opnieuw installeert; een back-up kan het oude nummer terugzetten. Na een fatale fout stuurt de app bij de volgende controle ook een korte foutbeschrijving mee (hoogstens 1024 tekens).</li>
 <li><strong>Waarom:</strong> om software-updates te kunnen leveren.</li>
 <li><strong>Met wie:</strong> de updatedienst van Expo (<code>u.expo.dev</code>). Het installatienummer is geen naam, maar Expo kan er wel aan herkennen dat opeenvolgende controles van dezelfde installatie komen.</li>
 </ul>
+<h3>7.6 Weer bij een route — Open-Meteo</h3>
+<ul>
+<li><strong>Wat:</strong> wanneer de app een geplande route toont, vraagt ze de weersverwachting op voor de omgeving van je vertrekpunt. Het vertrekpunt wordt eerst afgerond op 0,05 graden (ongeveer 4 km); alleen die afgeronde plek gaat mee. Je precieze positie, je bestemming en je route gaan niet mee, en ook geen installatienummer, toestel-nummer of account. Zoals bij elk internetverzoek ziet Open-Meteo wel je IP-adres.</li>
+<li><strong>Wat je terugkrijgt:</strong> een verwachting per uur voor de komende twee dagen (temperatuur, neerslag, kans op neerslag, windsnelheid en windrichting). De app maakt daar één regel onder de route van, met de bronvermelding erbij.</li>
+<li><strong>Bewaartermijn:</strong> de app houdt het antwoord hoogstens 30 minuten in het werkgeheugen, zodat dezelfde plek niet opnieuw wordt opgevraagd; het wordt niet op schijf bewaard. Lukt het opvragen niet, dan blijft de regel weg en wordt er niets gelogd.</li>
+<li><strong>Met wie:</strong> Open-Meteo (<code>api.open-meteo.com</code>). Weerdata: Open-Meteo.com, onder de licentie CC BY 4.0. Een weersverwachting kan afwijken van het weer dat je onderweg krijgt.</li>
+</ul>
+<h3>7.7 Crashmeldingen — Sentry</h3>
+<p>De app bevat een module voor crashmeldingen van Sentry. Ze staat pas aan wanneer de uitgever ze voor de app heeft ingesteld; zolang dat niet zo is, wordt er niets naar Sentry verstuurd. Zodra crashmeldingen aanstaan, geldt het volgende.</p>
+<ul>
+<li><strong>Wat:</strong> wanneer de app crasht of een fout tegenkomt, stuurt ze een foutmelding met de plek in de code waar het misliep, het model van je toestel, de versie van het besturingssysteem en de versie van de app.</li>
+<li><strong>Wat niet:</strong> geen naam, e-mailadres, locatie, routes, ritten of zoekopdrachten. Berichten uit het logboek van de app en de adressen van internetverzoeken gaan niet mee, en er wordt geen opname van je scherm gemaakt.</li>
+<li><strong>Bij een crash van de app zelf</strong> (dus niet bij een fout die de app nog kon opvangen) stuurt de module de melding rechtstreeks. Die bevat dan ook technische gegevens van je toestel, zoals vrij geheugen en vrije opslag, batterijniveau, schermgrootte, taal en tijdzone, en mogelijk een willekeurig installatienummer dat niet aan je naam of een account gekoppeld is.</li>
+<li><strong>IP-adres:</strong> Sentry ziet je IP-adres wanneer de melding binnenkomt. Het bewaren van IP-adressen staat in ons Sentry-project uit.</li>
+<li><strong>Waarom:</strong> om fouten en crashes in de app te vinden en op te lossen.</li>
+<li><strong>Waar en hoe lang:</strong> de meldingen worden bewaard in de EU (Frankfurt, Duitsland), zo lang als het plan bij Sentry toelaat (bij het gratis plan 30 dagen).</li>
+<li><strong>Met wie:</strong> Sentry (<code>sentry.io</code>).</li>
+</ul>
+<h3>7.8 Straatbeeld bekijken — Google Maps</h3>
+<p>Bij een mooie route toont de app hoogstens drie mooie stukken met een link naar het straatbeeld. Tik je op zo'n link, dan opent je toestel Google Maps (app of browser) met de coördinaat van dat punt op de route en de kijkrichting. De app stuurt zelf niets; wat Google daarna verwerkt, valt onder het privacybeleid van Google. Zonder tik gebeurt er niets.</p>
 <p>We hebben geen toegang tot de gegevens die deze diensten zelf bijhouden. Hun privacybeleid:</p>
 <ul>
 <li>Photon/Komoot: https://www.komoot.com/privacy</li>
@@ -173,6 +196,9 @@ nav.lang a {
 <li>MapTiler: https://www.maptiler.com/privacy-policy/</li>
 <li>GitHub: https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement</li>
 <li>Expo: https://expo.dev/privacy</li>
+<li>Open-Meteo: https://open-meteo.com/en/terms</li>
+<li>Sentry: https://sentry.io/privacy/</li>
+<li>Google: https://policies.google.com/privacy</li>
 </ul>
 <hr>
 <h2>8. Lokale instellingen</h2>
@@ -182,14 +208,15 @@ nav.lang a {
 <ul>
 <li>Geen advertenties of advertentie-trackers.</li>
 <li>Geen verkoop of commercieel delen van je gegevens.</li>
-<li>Geen analytics of marketing-trackers (geen Google Analytics, Firebase Analytics, Mixpanel of vergelijkbaar).</li>
+<li>Geen analytics of marketing-trackers (geen Google Analytics, Firebase Analytics, Mixpanel of vergelijkbaar). Crashmeldingen (sectie 7.7) dienen enkel om fouten op te lossen, niet om je gebruik te volgen.</li>
 <li>Geen account of login.</li>
 <li>Geen toegang tot je contacten, foto's, microfoon of camera.</li>
+<li>Geen spraakdienst op internet: de gesproken aanwijzingen zijn opnames die in de app zitten, met de stem van je toestel als terugval. De app stuurt geen tekst naar een spraakdienst.</li>
 </ul>
 <hr>
 <h2>10. Beveiliging</h2>
 <p>Je gegevens staan in de afgeschermde app-opslag van je toestel, waar andere apps niet bij kunnen. Verbindingen met externe diensten verlopen over HTTPS.</p>
-<p>Heb je op je toestel de back-up van Apple (iCloud) of Google aangezet, dan kunnen je ritten, meldingen en plaatsen deel uitmaken van die back-up. Die back-up beheer je in de instellingen van je toestel; FortyFive heeft er geen toegang toe.</p>
+<p>Heb je op je toestel een back-up naar je cloudaccount aangezet (bijvoorbeeld iCloud), dan kunnen je ritten, meldingen en plaatsen deel uitmaken van die back-up. Die back-up beheer je in de instellingen van je toestel; FortyFive heeft er geen toegang toe.</p>
 <hr>
 <h2>11. Jouw rechten</h2>
 <p>Onder de AVG heb je recht op inzage, correctie, verwijdering, beperking van de verwerking, bezwaar, overdraagbaarheid en het intrekken van je toestemming.</p>
@@ -203,12 +230,12 @@ nav.lang a {
 <p>Wanneer de app nieuwe functies krijgt die de verwerking van gegevens wijzigen, passen we dit beleid aan. Bij belangrijke wijzigingen brengen we je op de hoogte in de app. De actuele versie staat altijd in de app (Instellingen → Juridisch) en op de website.</p>
 <hr>
 <h2>14. Kaartdata en bronvermelding</h2>
-<p>Routing- en kaartgegevens zijn (mede) gebaseerd op <strong>OpenStreetMap</strong> © OpenStreetMap-bijdragers, beschikbaar onder de Open Database License (ODbL): https://www.openstreetmap.org/copyright. Kaarttegels © MapTiler.</p>
+<p>Routing- en kaartgegevens zijn (mede) gebaseerd op <strong>OpenStreetMap</strong> © OpenStreetMap-bijdragers, beschikbaar onder de Open Database License (ODbL): https://www.openstreetmap.org/copyright. Kaarttegels © MapTiler (met het MapTiler-logo op de kaart). Weerdata: Open-Meteo.com, CC BY 4.0: https://open-meteo.com/.</p>
 <hr>
 <h2>15. Contact</h2>
 <p>Vragen over dit privacybeleid of over je gegevens: <strong>gust.maekelberg@gmail.com</strong>. We antwoorden binnen 30 dagen.</p>
 <hr>
-<p><em>FortyFive: Speedpedelec GPS is een persoonlijk project van Gust Maekelberg en is niet verbonden aan Speed Pedelec Vlaanderen, het Agentschap Wegen en Verkeer, de OpenStreetMap Foundation, MapTiler, Komoot, Strava, Garmin of enige andere organisatie.</em></p>
+<p><em>FortyFive: Speedpedelec GPS is een persoonlijk project van Gust Maekelberg en is niet verbonden aan Speed Pedelec Vlaanderen, het Agentschap Wegen en Verkeer, de OpenStreetMap Foundation, MapTiler, Komoot, Open-Meteo, Sentry, Strava, Garmin of enige andere organisatie.</em></p>
     <div class="footer">
       <p>FortyFive — een persoonlijk project van Gust Maekelberg.</p>
     </div>
